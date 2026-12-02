@@ -1,0 +1,14 @@
+# Everything generated from MIMIC-IV stays out of the repository.
+work/
+results/
+adapters*/
+logs/
+*.bin
+*.npz
+*.pt
+*.safetensors
+*.parquet
+*.partial.json
+__pycache__/
+*.pyc
+.env
