@@ -1,6 +1,6 @@
 # PRIME: Personalized Reasoning with Instructions and Micro-adapters for clinical forecasting from EHRs
 
-Code for **"Personalizing a frozen large language model for clinical forecasting with evolved instructions and micro-adapters"** (Inyoung Choi, Qi Long; University of Pennsylvania).
+Code for **"Personalizing frozen large language models for clinical forecasting with evolved instructions and micro-adapters"** (Inyoung Choi, Qi Long; University of Pennsylvania).
 
 PRIME predicts the diagnoses recorded at a patient's next encounter from their electronic health record. It personalizes a frozen large language model (LLM) at two levels and never modifies the backbone:
 
